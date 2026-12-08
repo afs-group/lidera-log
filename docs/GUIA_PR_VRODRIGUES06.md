@@ -126,8 +126,8 @@ Adicao seletiva:
 git add src/app/App.tsx
 git add package-lock.json
 git add Dockerfile docker-compose.yml .dockerignore .gitignore
-git add ACESSO_AFS_LIDERA_LOG_ACADEMY_DOCKER.md AGENTS.md CODEX.md
-git add GUIA_PR_VRODRIGUES06.md
+git add docs/ACESSO_AFS_LIDERA_LOG_ACADEMY_DOCKER.md AGENTS.md CODEX.md
+git add docs/GUIA_PR_VRODRIGUES06.md
 ```
 
 Se precisar parar de rastrear arquivos ja cobertos pelo `.gitignore`, use:

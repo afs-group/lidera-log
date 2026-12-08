@@ -7,7 +7,7 @@ Este projeto e uma landing page React/Vite exportada do Figma Make para a Lidera
 ## Antes de Alterar
 
 - Leia `CODEX.md`, `package.json`, `vite.config.ts`, `src/main.tsx` e as partes relevantes de `src/app/App.tsx`.
-- Para qualquer acao remota, leia `ACESSO_AFS_LIDERA_LOG_ACADEMY_DOCKER.md` antes de conectar.
+- Para qualquer acao remota, leia `docs/ACESSO_AFS_LIDERA_LOG_ACADEMY_DOCKER.md` antes de conectar.
 - Verifique `git status --short` antes de editar. Nao reverta alteracoes existentes sem pedido explicito.
 - Confirme se a mudanca deve afetar apenas a landing page ou tambem componentes reutilizaveis.
 
