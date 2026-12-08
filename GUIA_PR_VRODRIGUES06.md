@@ -8,7 +8,7 @@ Regra principal:
 
 - mudanca nova sempre sai de uma branch nova
 - a branch nunca deve ser `main`
-- o PR deve apontar para `oseutiltda/Projeto-AFS-Treinamento:main`
+- o PR deve apontar para `afs-group/lidera-log:main`
 - quando `vrodrigues06` nao tiver permissao de escrita no `origin`, o fluxo deve usar fork
 
 ## Quando usar este fluxo
@@ -38,7 +38,7 @@ gh repo view --json nameWithOwner,defaultBranchRef,viewerPermission,isFork
 
 Sinais esperados:
 
-- repositorio: `oseutiltda/Projeto-AFS-Treinamento`
+- repositorio: `afs-group/lidera-log`
 - branch base: `main`
 - conta ativa no `gh`: `vrodrigues06`
 
@@ -153,16 +153,16 @@ Se `gh repo view` mostrar `viewerPermission: READ`, assuma que o push nao vai pa
 
 Nesse caso:
 
-1. Crie ou reutilize o fork `vrodrigues06/Projeto-AFS-Treinamento`.
+1. Crie ou reutilize o fork `vrodrigues06/lidera-log`.
 2. Publique a branch no fork.
 3. Abra o PR do fork para o repositorio principal.
 
 Fluxo recomendado:
 
 ```bash
-gh repo fork oseutiltda/Projeto-AFS-Treinamento --remote fork
+gh repo fork afs-group/lidera-log --remote fork
 git push -u fork <nome-da-branch>
-gh pr create --repo oseutiltda/Projeto-AFS-Treinamento --base main --head vrodrigues06:<nome-da-branch>
+gh pr create --repo afs-group/lidera-log --base main --head vrodrigues06:<nome-da-branch>
 ```
 
 Se o fork ja existir, apenas confirme os remotes:
@@ -173,8 +173,8 @@ git remote -v
 
 Resultado esperado:
 
-- `origin` aponta para `oseutiltda/Projeto-AFS-Treinamento`
-- `fork` aponta para `vrodrigues06/Projeto-AFS-Treinamento`
+- `origin` aponta para `afs-group/lidera-log`
+- `fork` aponta para `vrodrigues06/lidera-log`
 
 ## Estrutura recomendada do PR
 
@@ -215,9 +215,9 @@ npm run dev
 git status --short
 git add <arquivos>
 git commit -m "feat: descricao objetiva"
-gh repo fork oseutiltda/Projeto-AFS-Treinamento --remote fork
+gh repo fork afs-group/lidera-log --remote fork
 git push -u fork feat/nome-da-mudanca
-gh pr create --repo oseutiltda/Projeto-AFS-Treinamento --base main --head vrodrigues06:feat/nome-da-mudanca
+gh pr create --repo afs-group/lidera-log --base main --head vrodrigues06:feat/nome-da-mudanca
 ```
 
 Quando as alteracoes ja estiverem locais e ainda sem branch:
@@ -230,9 +230,9 @@ npm run build
 git status --short
 git add <arquivos>
 git commit -m "feat: descricao objetiva"
-gh repo fork oseutiltda/Projeto-AFS-Treinamento --remote fork
+gh repo fork afs-group/lidera-log --remote fork
 git push -u fork feat/nome-da-mudanca
-gh pr create --repo oseutiltda/Projeto-AFS-Treinamento --base main --head vrodrigues06:feat/nome-da-mudanca
+gh pr create --repo afs-group/lidera-log --base main --head vrodrigues06:feat/nome-da-mudanca
 ```
 
 ## Regras que nao devem ser quebradas

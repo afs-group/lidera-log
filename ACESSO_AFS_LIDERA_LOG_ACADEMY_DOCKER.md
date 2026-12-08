@@ -13,6 +13,7 @@ O alvo correto deste projeto e:
 - alias: `Site - lideralogacademy.com.br`
 - host: `env-8825746.sp1.br.saveincloud.net.br`
 - pasta do projeto no node da aplicacao: `/root/Projeto-AFS-Treinamento`
+- repositorio no GitHub: `afs-group/lidera-log` (renomeado de `Projeto-AFS-Treinamento` em 2026-12-08). A pasta e o `origin` do servidor mantem o nome antigo; o GitHub redireciona `git pull` para o repositorio novo.
 
 ## Regra de uso deste guia
 
