@@ -35,13 +35,13 @@ Observacoes:
 
 ## Fluxo de PR
 
-Para publicar mudancas via GitHub com a conta `vrodrigues06`, siga o guia dedicado em `GUIA_PR_VRODRIGUES06.md`.
+Para publicar mudancas via GitHub com a conta `vrodrigues06`, siga o guia dedicado em `docs/GUIA_PR_VRODRIGUES06.md`.
 
 Regra operacional: mudanca nova sai sempre de branch nova, nunca de `main`.
 
 ## Estrutura Relevante
 
-- `ACESSO_AFS_LIDERA_LOG_ACADEMY_DOCKER.md`: guia validado de acesso ao ambiente SaveInCloud `Site - lideralogacademy.com.br`.
+- `docs/ACESSO_AFS_LIDERA_LOG_ACADEMY_DOCKER.md`: guia validado de acesso ao ambiente SaveInCloud `Site - lideralogacademy.com.br`.
 - `Dockerfile`: build multi-stage; compila o Vite com Node 22 e serve `dist/` com NGINX oficial.
 - `docker-compose.yml`: servico `frontend` publicado em `80:80`, container `lidera-log-academy-site`.
 - `.dockerignore`: exclui dependencias, build local, Git e envs do contexto Docker.
@@ -93,7 +93,7 @@ Como nao ha testes automatizados, a validacao visual/manual e parte importante d
 
 O ambiente remoto validado fica em `AFS-Microservicos > Dev > Site - lideralogacademy.com.br`, host `env-8825746.sp1.br.saveincloud.net.br`.
 
-Consulte `ACESSO_AFS_LIDERA_LOG_ACADEMY_DOCKER.md` antes de qualquer manutencao remota.
+Consulte `docs/ACESSO_AFS_LIDERA_LOG_ACADEMY_DOCKER.md` antes de qualquer manutencao remota.
 
 Atualizacao de 2026-05-28: o Docker foi configurado no projeto com `Dockerfile`, `.dockerignore` e `docker-compose.yml`. No node `Docker Engine CE`, o compose sobe o container `lidera-log-academy-site` com imagem `lidera-log-academy-site:latest`, porta `80:80`, healthcheck HTTP e rede `lidera_log_academy_net`. A validacao remota retornou `200 OK` em `http://127.0.0.1/` e `http://10.100.37.91/`.
 
